@@ -209,10 +209,25 @@ export const lab = [
 ];
 
 // Newsletter editions on LinkedIn, newest first. Add each new edition to the top.
+// Helper: npm run newsletter:add -- <linkedin-pulse-url> [more-urls...]
 export const newsletter = {
   name: 'UXBYSAMEER Weekly AI Digest',
   followUrl: 'https://www.linkedin.com/in/sameerul',
   editions: [
+    {
+      date: 'Dec 3, 2026',
+      title: 'MCP is not dying. Your agent is just reading too much.',
+      dek: "MCP isn't the problem. Loading every tool and piping every result through the model is. Progressive discovery and Code Mode cut token waste and improve agent quality when used deliberately.",
+      url: 'https://www.linkedin.com/pulse/mcp-dying-your-agent-just-reading-too-much-sameer-ul-haque-sdzjc/',
+      art: { pattern: 'checker', colors: ['#111111', '#63d8ea'] },
+    },
+    {
+      date: 'Oct 22, 2026',
+      title: 'The design process did not die. It got cheap.',
+      dek: "AI collapsed the cost of making. The work moved from producing one polished artifact to generating options, choosing responsibly, and showing what you killed and why.",
+      url: 'https://www.linkedin.com/pulse/design-process-did-die-got-cheap-sameer-ul-haque-tfx8c/',
+      art: { pattern: 'stripes', colors: ['#ff6a2b', '#ffd84a'] },
+    },
     {
       date: 'Sep 24, 2026',
       title: "Your website got quietly demoted. Here's the data on what replaced it.",
