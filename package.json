@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "knowledge": "node scripts/build-knowledge.mjs",
+    "newsletter:add": "node scripts/add-newsletter-edition.mjs",
     "dev": "vite",
     "dev:api": "npm run knowledge && wrangler pages dev public --port 8788",
     "build": "npm run knowledge && vite build",
