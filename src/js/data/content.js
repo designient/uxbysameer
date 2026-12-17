@@ -215,6 +215,13 @@ export const newsletter = {
   followUrl: 'https://www.linkedin.com/in/sameerul',
   editions: [
     {
+      date: 'Dec 15, 2026',
+      title: 'Your AI now speaks first. Design the silence.',
+      dek: 'Until now, AI mostly waited for you to type. You opened the app, you framed the problem, you judged the answer.',
+      url: 'https://www.linkedin.com/pulse/your-ai-now-speaks-first-design-silence-sameer-ul-haque-xru9c/',
+      art: { pattern: 'checker', colors: ['#ff6a2b', '#ffd84a'] },
+    },
+    {
       date: 'Dec 3, 2026',
       title: 'MCP is not dying. Your agent is just reading too much.',
       dek: "MCP isn't the problem. Loading every tool and piping every result through the model is. Progressive discovery and Code Mode cut token waste and improve agent quality when used deliberately.",

@@ -63,6 +63,7 @@ Edit this file to change what the agent knows. Run `npm run build` (or `npm run 
 ## Newsletter (/newsletter)
 
 - Name: UXBYSAMEER Weekly AI Digest, published on LinkedIn. Honest takes on new AI models, tools and shifts, and whether they're actually worth checking. Each edition ends with Sameer's take and the caveats.
+- Dec 15, 2026 — "Your AI now speaks first. Design the silence." Until now, AI mostly waited for you to type. You opened the app, you framed the problem, you judged the answer. https://www.linkedin.com/pulse/your-ai-now-speaks-first-design-silence-sameer-ul-haque-xru9c/
 - Dec 3, 2026 — "MCP is not dying. Your agent is just reading too much." MCP is growing; the real issue is bad tool-loading defaults. Progressive discovery and Code Mode reduce token cost and can improve quality when used with proper guardrails. https://www.linkedin.com/pulse/mcp-dying-your-agent-just-reading-too-much-sameer-ul-haque-sdzjc/
 - Oct 22, 2026 — "The design process did not die. It got cheap." As AI slashes prototyping cost, the durable skill shifts to decision quality: choosing what to build and defending what you cut. https://www.linkedin.com/pulse/design-process-did-die-got-cheap-sameer-ul-haque-tfx8c/
 - Sep 24, 2026 — "Your website got quietly demoted. Here's the data on what replaced it." AI assistants now do a website's two old jobs (getting found and building trust), and the evidence they cite is shifting toward video. https://www.linkedin.com/pulse/your-website-got-quietly-demoted-heres-data-what-sameer-ul-haque-mjryf
